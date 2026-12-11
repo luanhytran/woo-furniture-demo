@@ -1,0 +1,17 @@
+{
+  "name": "woo-furniture-demo",
+  "version": "1.0.0",
+  "description": "Nhà Êm: WooCommerce furniture shop demo for WordPress Playground",
+  "scripts": {
+    "images": "node gen-images.mjs",
+    "build": "node build.mjs https://raw.githubusercontent.com/luanhytran/woo-furniture-demo/main/assets.zip"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  },
+  "private": true
+}

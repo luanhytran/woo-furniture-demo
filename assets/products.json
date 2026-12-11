@@ -1,0 +1,413 @@
+{
+ "fabrics": {
+  "reu": [
+   "Xám rêu",
+   "#8b978a"
+  ],
+  "cat": [
+   "Be cát",
+   "#cdb999"
+  ],
+  "dem": [
+   "Xanh đêm",
+   "#34465e"
+  ],
+  "gach": [
+   "Cam gạch",
+   "#b8673f"
+  ],
+  "kem": [
+   "Kem",
+   "#e4dac8"
+  ],
+  "oc": [
+   "Nâu óc chó",
+   "#6b4a33"
+  ],
+  "soi": [
+   "Gỗ sồi",
+   "#c49a6c"
+  ],
+  "trang": [
+   "Trắng sữa",
+   "#efebe4"
+  ],
+  "den": [
+   "Đen nhám",
+   "#2e2e2e"
+  ]
+ },
+ "categories": [
+  {
+   "slug": "sofa",
+   "name": "Sofa",
+   "image": "cat-sofa.png"
+  },
+  {
+   "slug": "armchair",
+   "name": "Armchair",
+   "image": "cat-armchair.png"
+  },
+  {
+   "slug": "don",
+   "name": "Đôn",
+   "image": "cat-don.png"
+  },
+  {
+   "slug": "giuong",
+   "name": "Giường",
+   "image": "cat-giuong.png"
+  },
+  {
+   "slug": "tu-quan-ao",
+   "name": "Tủ quần áo",
+   "image": "cat-tu-quan-ao.png"
+  },
+  {
+   "slug": "ke-sach",
+   "name": "Kệ sách",
+   "image": "cat-ke-sach.png"
+  },
+  {
+   "slug": "ban",
+   "name": "Bàn",
+   "image": "cat-ban.png"
+  },
+  {
+   "slug": "den",
+   "name": "Đèn",
+   "image": "cat-den.png"
+  }
+ ],
+ "products": [
+  {
+   "slug": "sofa-bang-may",
+   "name": "Sofa băng Mây",
+   "category": "sofa",
+   "featured": true,
+   "description": "Sofa băng tựa lưng thấp, nệm mút D40 bọc vải dệt chống bám lông. Khung gỗ dầu sấy, chân gỗ sồi.",
+   "sizes": [
+    [
+     "1m8",
+     12900000
+    ],
+    [
+     "2m1",
+     14900000
+    ],
+    [
+     "2m4",
+     16900000
+    ]
+   ],
+   "colours": [
+    "reu",
+    "cat",
+    "dem"
+   ],
+   "images": {
+    "reu": "sofa-bang-may-reu.png",
+    "cat": "sofa-bang-may-cat.png",
+    "dem": "sofa-bang-may-dem.png"
+   }
+  },
+  {
+   "slug": "sofa-goc-doi",
+   "name": "Sofa góc Đồi",
+   "category": "sofa",
+   "featured": true,
+   "description": "Sofa góc chữ L cho phòng khách rộng, đổi được chiều góc trái hoặc phải khi đặt hàng.",
+   "sizes": [
+    [
+     "2m4 × 1m6",
+     21900000
+    ],
+    [
+     "2m8 × 1m8",
+     25900000
+    ]
+   ],
+   "colours": [
+    "cat",
+    "dem",
+    "gach"
+   ],
+   "images": {
+    "cat": "sofa-goc-doi-cat.png",
+    "dem": "sofa-goc-doi-dem.png",
+    "gach": "sofa-goc-doi-gach.png"
+   }
+  },
+  {
+   "slug": "sofa-bed-gap-gon",
+   "name": "Sofa bed Gấp Gọn",
+   "category": "sofa",
+   "featured": true,
+   "description": "Ban ngày là sofa, ban đêm kéo ra thành giường cho khách. Hợp căn hộ một phòng ngủ.",
+   "sizes": [
+    [
+     "1m6",
+     9490000
+    ],
+    [
+     "1m9",
+     10990000
+    ]
+   ],
+   "colours": [
+    "kem",
+    "reu"
+   ],
+   "images": {
+    "kem": "sofa-bed-gap-gon-kem.png",
+    "reu": "sofa-bed-gap-gon-reu.png"
+   }
+  },
+  {
+   "slug": "armchair-o-meo",
+   "name": "Armchair Ổ Mèo",
+   "category": "armchair",
+   "featured": true,
+   "description": "Ghế bành tay cong ôm người, đặt cạnh cửa sổ hoặc góc đọc sách.",
+   "sizes": [
+    [
+     "Tiêu chuẩn",
+     5990000
+    ]
+   ],
+   "colours": [
+    "gach",
+    "cat",
+    "reu"
+   ],
+   "images": {
+    "gach": "armchair-o-meo-gach.png",
+    "cat": "armchair-o-meo-cat.png",
+    "reu": "armchair-o-meo-reu.png"
+   }
+  },
+  {
+   "slug": "armchair-doc-sach",
+   "name": "Armchair Đọc Sách",
+   "category": "armchair",
+   "featured": false,
+   "description": "Lưng cao đỡ cổ, nệm dày, ngồi lâu không mỏi.",
+   "sizes": [
+    [
+     "Tiêu chuẩn",
+     6990000
+    ]
+   ],
+   "colours": [
+    "dem",
+    "kem"
+   ],
+   "images": {
+    "dem": "armchair-doc-sach-dem.png",
+    "kem": "armchair-doc-sach-kem.png"
+   }
+  },
+  {
+   "slug": "don-tron-nam",
+   "name": "Đôn tròn Nấm",
+   "category": "don",
+   "featured": false,
+   "description": "Đôn tròn bọc vải, dùng làm ghế phụ hoặc gác chân.",
+   "sizes": [
+    [
+     "Ø45",
+     990000
+    ],
+    [
+     "Ø60",
+     1290000
+    ]
+   ],
+   "colours": [
+    "gach",
+    "reu",
+    "cat"
+   ],
+   "images": {
+    "gach": "don-tron-nam-gach.png",
+    "reu": "don-tron-nam-reu.png",
+    "cat": "don-tron-nam-cat.png"
+   }
+  },
+  {
+   "slug": "giuong-go-la-me",
+   "name": "Giường gỗ Lá Me",
+   "category": "giuong",
+   "featured": true,
+   "description": "Giường gỗ cao su ghép, đầu giường thấp, dát giường chịu lực.",
+   "sizes": [
+    [
+     "1m4",
+     5490000
+    ],
+    [
+     "1m6",
+     6290000
+    ],
+    [
+     "1m8",
+     6990000
+    ]
+   ],
+   "colours": [
+    "soi",
+    "oc"
+   ],
+   "images": {
+    "soi": "giuong-go-la-me-soi.png",
+    "oc": "giuong-go-la-me-oc.png"
+   }
+  },
+  {
+   "slug": "giuong-boc-nem-may-trang",
+   "name": "Giường bọc nệm Mây Trắng",
+   "category": "giuong",
+   "featured": false,
+   "description": "Đầu giường bọc nệm êm để tựa đọc sách, vải tháo rời giặt được.",
+   "sizes": [
+    [
+     "1m6",
+     8990000
+    ],
+    [
+     "1m8",
+     9790000
+    ]
+   ],
+   "colours": [
+    "kem",
+    "reu"
+   ],
+   "images": {
+    "kem": "giuong-boc-nem-may-trang-kem.png",
+    "reu": "giuong-boc-nem-may-trang-reu.png"
+   }
+  },
+  {
+   "slug": "tu-quan-ao-ba-canh",
+   "name": "Tủ quần áo Ba Cánh",
+   "category": "tu-quan-ao",
+   "featured": true,
+   "description": "Ba cánh mở, một ngăn treo dài, hai ngăn kéo. Gỗ MDF chống ẩm phủ melamine.",
+   "sizes": [
+    [
+     "1m2",
+     12490000
+    ],
+    [
+     "1m6",
+     15490000
+    ]
+   ],
+   "colours": [
+    "soi",
+    "trang"
+   ],
+   "images": {
+    "soi": "tu-quan-ao-ba-canh-soi.png",
+    "trang": "tu-quan-ao-ba-canh-trang.png"
+   }
+  },
+  {
+   "slug": "ke-sach-bac-thang",
+   "name": "Kệ sách Bậc Thang",
+   "category": "ke-sach",
+   "featured": false,
+   "description": "Kệ dựa tường năm tầng, không cần khoan tường.",
+   "sizes": [
+    [
+     "5 tầng",
+     2890000
+    ]
+   ],
+   "colours": [
+    "soi",
+    "oc",
+    "den"
+   ],
+   "images": {
+    "soi": "ke-sach-bac-thang-soi.png",
+    "oc": "ke-sach-bac-thang-oc.png",
+    "den": "ke-sach-bac-thang-den.png"
+   }
+  },
+  {
+   "slug": "ban-tra-tron-go",
+   "name": "Bàn trà Tròn Gỗ",
+   "category": "ban",
+   "featured": true,
+   "description": "Bàn trà mặt tròn ba chân, góc bo không va đập.",
+   "sizes": [
+    [
+     "Ø80",
+     1790000
+    ],
+    [
+     "Ø100",
+     2190000
+    ]
+   ],
+   "colours": [
+    "soi",
+    "oc"
+   ],
+   "images": {
+    "soi": "ban-tra-tron-go-soi.png",
+    "oc": "ban-tra-tron-go-oc.png"
+   }
+  },
+  {
+   "slug": "ban-lam-viec-gon",
+   "name": "Bàn làm việc Gọn",
+   "category": "ban",
+   "featured": false,
+   "description": "Bàn làm việc có hộc kéo, vừa góc phòng ngủ.",
+   "sizes": [
+    [
+     "1m",
+     2490000
+    ],
+    [
+     "1m2",
+     2790000
+    ]
+   ],
+   "colours": [
+    "soi",
+    "trang"
+   ],
+   "images": {
+    "soi": "ban-lam-viec-gon-soi.png",
+    "trang": "ban-lam-viec-gon-trang.png"
+   }
+  },
+  {
+   "slug": "den-cay-vom",
+   "name": "Đèn cây Vòm",
+   "category": "den",
+   "featured": true,
+   "description": "Đèn cây cần cong, chao vải, ánh sáng vàng ấm.",
+   "sizes": [
+    [
+     "1m6",
+     1490000
+    ]
+   ],
+   "colours": [
+    "kem",
+    "den"
+   ],
+   "images": {
+    "kem": "den-cay-vom-kem.png",
+    "den": "den-cay-vom-den.png"
+   }
+  }
+ ],
+ "hero": "hero.png",
+ "showroom": "showroom.png"
+}
