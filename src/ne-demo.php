@@ -22,6 +22,9 @@ body,h1,h2,h3,h4,.wp-block-navigation{font-family:"Be Vietnam Pro",system-ui,san
 h1,h2,h3{letter-spacing:-.01em}
 .ne-topbar{background:var(--ne-deep);color:#e4ece8;font-size:14px;padding:8px max(16px,4vw);display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
 .ne-topbar a{color:inherit}
+.ne-header{padding:14px max(16px,4vw)!important;border-bottom:1px solid #e5ddd1}
+.ne-header .wp-block-site-title{font-weight:700;font-size:21px}
+.ne-header .wp-block-site-title a{text-decoration:none}
 .home main{margin-top:0!important;padding-top:0!important}
 .home .entry-content>*:first-child,.home .wp-block-post-content>*:first-child{margin-top:0!important}
 .ne-hero{background:var(--ne-deep);color:#f3f1ea;padding:clamp(32px,5vw,72px) max(16px,4vw)!important}

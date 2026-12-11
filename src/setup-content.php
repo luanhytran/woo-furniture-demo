@@ -277,6 +277,27 @@ wp_insert_post( [
 		. $link( 'Liên hệ', get_permalink( $contact_id ) ),
 ] );
 
+// ---- Header template part: logo, menu, account and cart icons ----
+$header = '<!-- wp:group {"align":"full","className":"ne-header","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull ne-header"><!-- wp:group {"align":"wide","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between"}} -->
+<div class="wp-block-group alignwide"><!-- wp:site-title {"level":0} /-->
+<!-- wp:group {"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"right"}} -->
+<div class="wp-block-group"><!-- wp:navigation {"overlayBackgroundColor":"base","overlayTextColor":"contrast","layout":{"type":"flex","justifyContent":"right","flexWrap":"wrap"}} /-->
+<!-- wp:woocommerce/customer-account {"displayStyle":"icon_only","iconStyle":"line","iconClass":"wc-block-customer-account__account-icon"} /-->
+<!-- wp:woocommerce/mini-cart /--></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group -->';
+$hp = wp_insert_post( [
+	'post_type'    => 'wp_template_part',
+	'post_status'  => 'publish',
+	'post_name'    => 'header',
+	'post_title'   => 'Header',
+	'post_content' => $header,
+] );
+wp_set_object_terms( $hp, get_stylesheet(), 'wp_theme' );
+wp_set_object_terms( $hp, 'header', 'wp_template_part_area' );
+
 // ---- Footer template part ----
 $footer_links = fn( $pairs ) => b_list( array_map( fn( $x ) => "<a href=\"{$x[1]}\">{$x[0]}</a>", $pairs ) );
 $footer = b_group(

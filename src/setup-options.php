@@ -68,10 +68,10 @@ foreach ( $options as $key => $value ) {
 	update_option( $key, $value );
 }
 
-// Let WooCommerce add the mini-cart and account icons to the block theme header.
-// It only sets this itself when a block theme was active at install time, which
-// differs between Playground runs.
-update_option( 'woocommerce_hooked_blocks_version', WC()->version );
+// The header template part (setup-content.php) places the mini-cart and account
+// icons itself. Turn off WooCommerce's automatic insertion, which only runs on some
+// Playground builds, so the icons are always there exactly once.
+update_option( 'woocommerce_hooked_blocks_version', 'no' );
 
 // Pretty Vietnamese URLs; rules are rebuilt on the next request with the new bases.
 global $wp_rewrite;
