@@ -2,7 +2,7 @@
 //   blueprint.local.json → run on this computer (assets mounted from ./assets)
 //   blueprint.json       → shareable link (assets downloaded from ASSETS_ZIP_URL)
 // Usage: node build.mjs [https://raw.githubusercontent.com/<user>/<repo>/main/assets.zip]
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 
 const src = f => readFileSync(new URL(`./src/${f}`, import.meta.url), 'utf8');
@@ -33,6 +33,11 @@ writeFileSync(new URL('./blueprint.json', import.meta.url), JSON.stringify(base(
   { step: 'unzip', zipFile: { resource: 'url', url: zipUrl }, extractToPath: '/demo-assets' },
 ]), null, 1));
 
-// Zip the assets for the online version (Windows tar writes zip with -a).
-execFileSync('tar', ['-a', '-cf', 'assets.zip', '-C', 'assets', '.'], { cwd: new URL('.', import.meta.url) });
+// Zip the assets for the online version. Use Windows' own bsdtar: Git Bash's GNU
+// tar ignores -a and silently writes a tar file named .zip.
+const tar = process.platform === 'win32' ? `${process.env.SystemRoot || 'C:\\Windows'}\\System32\\tar.exe` : 'bsdtar';
+const files = readdirSync(new URL('./assets/', import.meta.url));
+execFileSync(tar, ['-a', '-cf', 'assets.zip', '-C', 'assets', ...files], { cwd: new URL('.', import.meta.url) });
+const magic = readFileSync(new URL('./assets.zip', import.meta.url)).subarray(0, 2).toString('latin1');
+if (magic !== 'PK') throw new Error('assets.zip is not a zip file (starts with ' + JSON.stringify(magic) + ')');
 console.log('Built blueprint.local.json, blueprint.json and assets.zip (assets URL: ' + zipUrl + ')');
